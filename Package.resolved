@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/arraypress/swift-app-automation.git",
       "state" : {
-        "revision" : "84a952631f3152f85751ee93e7c5e5e4869e72cc",
-        "version" : "0.1.0"
+        "revision" : "bd9564659fd17dff22679bc24fb46283baa9defc",
+        "version" : "0.2.0"
       }
     },
     {
